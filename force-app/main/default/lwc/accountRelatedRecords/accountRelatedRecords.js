@@ -24,6 +24,9 @@ import getOpportunityCount from "@salesforce/apex/AccountRelatedRecordsControlle
 import searchContacts from "@salesforce/apex/AccountRelatedRecordsController.searchContacts";
 import searchOpportunities from "@salesforce/apex/AccountRelatedRecordsController.searchOpportunities";
 
+// NOTE: Testing branch created for collaboration with Vishal Khandelwal
+// This branch demonstrates feature branch workflow and code collaboration practices
+
 /**
  * INTERVIEW TALKING POINTS:
  *
